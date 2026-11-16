@@ -1,0 +1,22 @@
+pdfplumber==0.11.10
+pandas==2.2.3          # 3.0.6 requires Python ≥3.11
+numpy==1.26.4          # 2.x series has partial compatibility with 3.10, but safest is 1.26.x
+scipy==1.14.1          # 1.18.1 requires higher Python
+scikit-learn==1.5.2    # 1.9.1 requires Python ≥3.11
+xgboost==2.1.3         # 3.4.1 too new
+lightgbm==4.5.0
+catboost==1.2.7
+mord==0.7
+optuna==3.6.1          # 5.0.0 requires Python ≥3.11
+pydantic==2.10.0
+pyyaml==6.0.2
+python-dotenv==1.0.1
+pytest==8.3.4          # 9.x requires newer Python
+matplotlib==3.9.2      # 3.11.x requires newer Python
+seaborn==0.13.2
+shap==0.46.0           # 0.52.0 too new
+google-genai==1.2.0    # Version doesn't correspond, needs adjustment
+langgraph==0.2.60
+langchain-core==0.3.30
+imbalanced-learn==0.13.0
+joblib==1.4.2
