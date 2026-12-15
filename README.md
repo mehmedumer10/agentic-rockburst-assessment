@@ -11,6 +11,7 @@ Physics-guided multi-agent system for rockburst grade (0–3) assessment with re
 <p align="center"><img src="docs/images/how-it-works.png" alt="How Agentic rockburst assessment works" width="100%"></p>
 
 <p align="center"><img src="docs/images/results.png" alt="Agentic rockburst assessment results" width="100%"></p>
+
 ## Quick start
 
 ```bash
