@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/banner.jpg" alt="Agentic rockburst assessment banner" width="100%"></p>
+
 # Agentic Rockburst Intensity Assessment
 
 Physics-guided multi-agent system for rockburst grade (0–3) assessment with reliability fusion, conformal uncertainty, and abstention.
@@ -6,6 +8,9 @@ Physics-guided multi-agent system for rockburst grade (0–3) assessment with re
 
 **Headline (nested-unbiased M1, final-hardening @ 5% near-dup):** QWK **0.689**, accuracy **0.613** (`rf__median`). Fusion reduces to calibrated max-probability (set A); mean \(R_{\mathrm{final}}\) 0.650 is still overconfident vs base accuracy (~0.57–0.59). Rules planner is the default (no API key). See [`reports/technical_report.md`](reports/technical_report.md) and [`reports/design_decisions_log.md`](reports/design_decisions_log.md).
 
+<p align="center"><img src="docs/images/how-it-works.png" alt="How Agentic rockburst assessment works" width="100%"></p>
+
+<p align="center"><img src="docs/images/results.png" alt="Agentic rockburst assessment results" width="100%"></p>
 ## Quick start
 
 ```bash
